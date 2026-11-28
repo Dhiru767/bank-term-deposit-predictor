@@ -220,23 +220,29 @@ The accompanying project report records 56 automated tests across account workfl
 
 ## Screenshots and implementation evidence
 
-Add screenshots from the actual running application to `docs/images/` and embed them below. Suggested evidence:
+Selected screenshots below were extracted from the accompanying project report. They show the authenticated dashboard, prediction form, prediction result, prediction history, and About page metrics.
 
-- Registration / login page
-- Authenticated dashboard
-- Prediction input form
-- Prediction result page
-- Prediction history
-- FastAPI `/docs` and health response
+### Dashboard
 
-Example Markdown once images have been committed:
+![Authenticated application dashboard](docs/images/dashboard.webp)
 
-```md
-![Prediction dashboard](docs/images/dashboard.png)
-![Prediction result](docs/images/prediction-result.png)
-```
+### Prediction form
 
-Only add real, sanitized screenshots. Do not include passwords, secret keys, private user data, or customer information.
+![Customer and campaign prediction form](docs/images/prediction-form.webp)
+
+### Prediction result
+
+![Prediction result page](docs/images/prediction-result.webp)
+
+### Prediction history
+
+![Prediction history page](docs/images/prediction-history.webp)
+
+### Model metrics
+
+![About page with model evaluation metrics](docs/images/about-metrics.webp)
+
+These are report screenshots and serve as implementation evidence; they are not live application captures. Do not include passwords, secret keys, private user data, or customer information.
 
 ## Limitations and future improvements
 
